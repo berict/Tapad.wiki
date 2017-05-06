@@ -1,5 +1,9 @@
 *Part of the history of Tapad, who knows?*
 
+### Version 2.2.1
+
+1. ***FIX***: App crashing on startup
+
 ### Version 2.2
 
 1. ***NEW***: Tablet screen size support
