@@ -1,1 +1,1 @@
-What(https://github.com/berict/Tapad/wiki/Changelog)
+[What](https://github.com/berict/Tapad/wiki/Changelog)
