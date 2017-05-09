@@ -1,11 +1,1 @@
-What
-
-ELSE
-
-*can*
-
-__a__
-
-**sidebar**
-
-CONTAINS? like
+What(https://github.com/berict/Tapad/wiki/Changelog)
