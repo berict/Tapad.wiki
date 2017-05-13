@@ -1,1 +1,5 @@
-[Changelog](https://github.com/berict/Tapad/wiki/Changelog)
+Nathan! Nathan! Nathan!
+Nathan! Nathan! Nathan!
+Nathan! Nathan! Nathan!
+Nathan! Nathan! Nathan!
+Nathan! Nathan! Nathan!
