@@ -1,4 +1,4 @@
-For support, problems and ideas, contact me at:  
+For more information, please visit:
 
 [Studio Berict](https://www.berict.com)
 
