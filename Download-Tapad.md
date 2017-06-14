@@ -2,7 +2,7 @@
 
 You can always find the latest version of Tapad in the link above.
 
-If you have been a [beta tester](https://goo.gl/a5V8kc), visiting that website will enable you to check and download the latest beta version.
+If you have been a [beta tester](https://goo.gl/a5V8kc), visiting Google Play will enable you to check and download the latest beta version.
 
 There will be occasions when Github releases go faster than Google Play releases. Visit [Github Tapad Releases](https://github.com/berict/Tapad/releases)
 
