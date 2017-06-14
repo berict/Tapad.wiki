@@ -1,4 +1,2 @@
-Nathan, the founder of Studio Berict, coded the program with all of his heart!
-
-*Words from the developer*
-> *"lol"*
+(c) 2017 Studio Berict.
+*All sound clip copyrights are reserved to the original creator.*
