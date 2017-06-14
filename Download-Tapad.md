@@ -7,3 +7,5 @@ If you have been a beta tester, visiting that website will enable you to check a
 There will be occasions when Github releases go faster than Google Play releases. Visit [Github Tapad Releases](https://github.com/berict/Tapad/releases)
 
 Mirrors (if tou cannot use google services):
+
+[Baidu Netdisk](http://pan.baidu.com/share/link?shareid=3827736675&uk=1614845568)
