@@ -1,3 +1,5 @@
+For support, problems and ideas, contact me at:  
+
 [Studio Berict](https://www.berict.com)
 
 [Facebook](https://facebook.com/studioberict)
