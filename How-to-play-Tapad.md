@@ -1,0 +1,1 @@
+Tapad is a easy-to-play game.
