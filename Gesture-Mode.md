@@ -1,4 +1,4 @@
-Gesture Mode is an in-game alternative game mode which is a brand new innovation of Tapad.
+Gesture Mode is an alternative game mode which is a brand new innovation of Tapad.
 
 ## Gesture Presets
 
