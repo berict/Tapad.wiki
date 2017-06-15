@@ -1,6 +1,6 @@
 ## Launch the app
 
-First of all, you need to download the app from [here](https://github.com/berict/Tapad/wiki/Download-Tapad/)
+First of all, you need to download the app from [here](https://github.com/berict/Tapad/wiki/Download-Tapad/).
 
 After installation of the app, run it and you will see the startup tutorial.
 
