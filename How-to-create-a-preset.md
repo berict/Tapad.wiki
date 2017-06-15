@@ -8,3 +8,12 @@ This page mainly explains how to use the preset creator and all you need to crea
 - A valid e-mail address that can both send and receive e-mails  
 
 ## How to...
+
+### Prepare your preset
+
+### Use your preset
+
+### Upload your preset
+
+### Validate your preset
+
