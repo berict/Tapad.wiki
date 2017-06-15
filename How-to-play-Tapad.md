@@ -8,9 +8,15 @@ See through the tutorial, and you will understand the basic operations of the so
 
 ## To Tapad beginners
 
+Select a preset to play with. A preset includes the sound clips, metadata, tutorials, etc.. There are two kinds of presets, the **normal presets** and **gesture presets**. The differences are explained shortly afterwards.
+
 Tap on the decks to select a deck. The selected deck will be shown in a color other than grey.
 
 Next, click one of the 17 panels in the play area (the 4x4 square panels and the one single on the top-right corner) and Tapad will play the corresponding sound!
+
+In **normal presets**, tapping on panels is the only way to play sounds. 
+
+However, our creative developers came up with a innovative way of playing! **Gesture presets**, marked as [img], will enable a player to play different sounds on a single panel. As the name infers, adding gesture on the sound panel by sliding it up, down, left. right (or only tapping) plays different sounds. See [Gesture Mode](https://github.com/berict/Tapad/wiki/Gesture-Mode) for more information.
 
 As you tried much of the panels you will try to create an order for all the sounds. In this way you can literally *play* a music from the beginning to the end!
 
