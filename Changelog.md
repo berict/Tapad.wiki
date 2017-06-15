@@ -1,5 +1,20 @@
 *Part of the history of Tapad, who knows?*
 
+### Version 2.3 Alpha 2
+
+1. ***DAMN***: **It crashes automatically on startup! Why did I even released the update!**
+
+### Version 2.3 Alpha 1
+
+1. ***NEW***: Preset store (Beta)
+2. ***NEW***: Added Studio Berict Discord channel
+3. ***IMPORTANT***: Tapad is free and open source now at https://github.com/berict/Tapad
+4. ***IMPROVEMENT***: Changed progress bar style
+5. ***IMPROVEMENT***: Faster loading
+6. ***IMPROVEMENT***: Updated libraries
+7. ***IMPROVEMENT***: Changed icons
+8. ***FIX***: Alan Walker – Faded preset
+
 ### Version 2.2.1
 
 1. ***FIX***: App crashing on startup
