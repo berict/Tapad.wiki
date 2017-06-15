@@ -2,7 +2,10 @@
 
 ### Version 2.3 Alpha 2
 
-1. ***DAMN***: **It crashes automatically on startup! Why did I even released the update!**
+1. ***NEW***: Pad reveal animations
+2. ***IMPROVEMENT***: Added no connection support on Preset store
+3. ***IMPROVEMENT***: Preset download cancel fixed
+
 
 ### Version 2.3 Alpha 1
 
