@@ -10,4 +10,4 @@ For more information, please visit:
 
 [YouTube](https://youtube.com/channel/UCAXcxUEs9Mc2gN4eWev3mAw)
 
-[Discord](https://discord.gg/CURAxs)
+[Discord](https://discord.gg/be5dzu)
