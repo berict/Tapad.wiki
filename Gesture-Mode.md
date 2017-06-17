@@ -18,7 +18,7 @@ To slide a panel, tap and hold on a square and then slide it in any one of the f
 
 A gesture preset has typically more sound clip slots (actually four times that of a normal preset, if fully used), so it can be significantly bigger and consume a longer time to load every time. When making a gesture preset, *please* try to lower its difficulty when playing the preset. For example, part of the sequence can be: At the same panel, slide it up, right, down, left, one at a time.
 
-However, it's sometimes easier to make a gesture preset if you have a preset made for launchpad already. A launchpad preset has more clip capacity, and Tapad's gesture mode shares the same feature. (Actually there is 8x8x8=512 on Launchpad, and 5x(4x4)x4=320 on Tapad's gesture mode.)
+However, it's sometimes easier to make a gesture preset if you have a preset made for launchpad already. A launchpad preset has more clip capacity, and Tapad's gesture mode shares the same feature. (Actually there is 8x8x8=512 on Launchpad, and 5x17x4=340 on Tapad's gesture mode.)
 
 ### Formatting
 
