@@ -1,4 +1,4 @@
-For more information, please visit:
+More about Studio Berict:
 
 [Studio Berict](https://www.berict.com)
 
