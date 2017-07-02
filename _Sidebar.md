@@ -1,13 +1,13 @@
 More about Studio Berict:
 
-[Studio Berict](https://www.berict.com)
+[*Studio Berict*](https://www.berict.com)
 
-[Facebook](https://facebook.com/studioberict)
+[*Facebook*](https://facebook.com/studioberict)
 
-[Twitter](https://twitter.com/studioberict)
+[*Twitter*](https://twitter.com/studioberict)
 
-[Google Plus](https://plus.google.com/u/0/117444496369895524856)
+[*Google Plus*](https://plus.google.com/u/0/117444496369895524856)
 
-[YouTube](https://youtube.com/channel/UCAXcxUEs9Mc2gN4eWev3mAw)
+[*YouTube*](https://youtube.com/channel/UCAXcxUEs9Mc2gN4eWev3mAw)
 
-[Discord](https://discord.gg/be5dzu)
+[*Discord*](https://discord.gg/be5dzu)
