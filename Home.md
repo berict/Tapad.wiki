@@ -26,18 +26,6 @@ Change the color you play, the color you see. Adding your sounds and patterns wi
 
 Tapad informs you about the artist of the song which you are playing. Show them love and support!
 
-#### Featuring
-
-• OMFG - Hello (Needs gesture fix)
-
-• The Chainsmokers - Roses (Needs fix)
-
-• Faded - Alan Walker (Needs vocal updates)
-
-• Marshmello - Alone (On work)
-
-• More songs coming soon!
-
 #### Communicate with Devs
 
 E-mail with dev, request songs and features. Play your favorite song on Tapad!
@@ -49,13 +37,3 @@ E-mail with dev, request songs and features. Play your favorite song on Tapad!
 [*Tapad* Changelog](https://github.com/berict/Tapad/wiki/Changelog)
 
 [*Tapad* Tutorial](https://github.com/berict/Tapad/wiki/Tutorial)
-
-[Studio Berict](https://www.berict.com)
-
-[Facebook](https://facebook.com/studioberict)
-
-[Twitter](https://twitter.com/studioberict)
-
-[Google Plus](https://plus.google.com/u/0/117444496369895524856)
-
-[YouTube](https://youtube.com/channel/UCAXcxUEs9Mc2gN4eWev3mAw)
