@@ -8,4 +8,5 @@ There will be occasions when Github releases go faster than Google Play releases
 
 Mirrors (if tou cannot use google services):
 
-[Baidu Netdisk](http://pan.baidu.com/share/link?shareid=3827736675&uk=1614845568)
+LATEST STABLE VERSION PLEASE CLICK: [Baidu Netdisk (2.2.1)](http://pan.baidu.com/s/1hrPogbM)
+BETA TESTER PLEASE LOOK HERE: [Baidu Netdisk (2.3 alpha 4)](http://pan.baidu.com/s/1eRRugMY)
