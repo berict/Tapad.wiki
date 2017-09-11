@@ -1,7 +1,12 @@
 # Tapad
 
-<a href="https://goo.gl/pmws51"><img src="https://play.google.com/intl/en_us/badges/images/generic/en_badge_web_generic.png" alt="Tapad is available on Google Play" height="64px"/></a>
+[![Build Status](https://travis-ci.org/berict/Tapad.svg?branch=master)](https://travis-ci.org/berict/Tapad)
+[![Codacy Badge](https://api.codacy.com/project/badge/Grade/fbf48cff762f476293f755d05c439946)](https://www.codacy.com/app/BedrockDev/Tapad?)
+[![Code Climate](https://codeclimate.com/github/berict/Tapad/badges/gpa.svg)](https://codeclimate.com/github/berict/Tapad)
+[![GitHub license](https://img.shields.io/github/license/mashape/apistatus.svg)](https://github.com/berict/Tapad/blob/master/LICENSE.txt)
 
+[***Get it on Google Play***](https://goo.gl/pmws51)
+ | 
 [***Be a beta tester***](https://goo.gl/a5V8kc)
 
 ### Remixing X Material Design
@@ -26,14 +31,14 @@ Change the color you play, the color you see. Adding your sounds and patterns wi
 
 Tapad informs you about the artist of the song which you are playing. Show them love and support!
 
+#### Featuring
+
+• Faded - Alan Walker
+
+• [More songs](https://github.com/berict/Tapad/projects/3) coming soon!
+
 #### Communicate with Devs
 
-E-mail with dev, request songs and features. Play your favorite song on Tapad!
+E-mail with dev, request songs and features.
 
-#### Related Links
-
-[*Tapad* Changelog](https://github.com/berict/Tapad/wiki/Changelog)
-
-[*Tapad* Tutorial](https://github.com/berict/Tapad/wiki/Tutorial)
-
-*Disclaimer - Every song / audio clips and its copyright belongs to its original artist. This app or its developer don't have copyright to all songs.*
+*Disclaimer - Every song / audio clip and its copyright belongs to its original artist. This app or its developer don't have copyright to all songs.*
