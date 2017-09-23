@@ -1,19 +1,24 @@
-## Usage of the page  
-This page mainly explains how to use the preset creator and all you need to create your own preset.  
-  
-## Materials you need  
-- A musical brain  
-- A computer with Internet connected and File Manager installed  
-- A software to process and cut the sound clips *(If you have sound clips downloaded already, this step can be skipped.)*  
-- A valid e-mail address that can both send and receive e-mails  
+You can create and discover presets on the preset store.
 
-## How to...
+### Step 1: Upload sound files
+1. Get sound files to use in the preset.
+2. On your computer, go to the [Preset creator](http://berict.com/tapad/preset-store/create).
+3. At the top, drag & drop sound files or click on the **upload icon** to select sound files.
 
-### Prepare your preset
+**IMPORTANT**: To add sound files, each files should be in a special format. Learn how to [make sound files for presets]().
 
-### Use your preset
+**Tip**: To see the uploaded sounds, click the decks on the **Preset visualizer**.
 
-### Upload your preset
+### Step 2: Enter preset details
+1. On the **Preset details** section, enter difficulty, genre, description, preset type, and version.
+2. On the **Song details** section, fill in the form and upload the album art to the song.
+3. On the **Song details** section, fill in the form and upload the artist image, icon.
 
-### Validate your preset
+**Tip**: Album art and artist image is preferred in **JPG/JPEG** format, and the artist icon should be **24-bit PNG** with transparent background.
 
+### Step 3: Enter additional informations
+1. On the **Song store details** section, enter buying links of the song.
+2. On the **Artist details** section, enter social media links of the artist.
+
+### Step 4: Export the preset
+1. At the top right (or bottom right), click Create preset ![](https://storage.googleapis.com/material-icons/external-assets/v4/icons/svg/ic_create_black_24px.svg).
