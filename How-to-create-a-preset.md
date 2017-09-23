@@ -22,3 +22,10 @@ You can create and discover presets on the preset store.
 
 ### Step 4: Export the preset
 1. At the top right (or bottom right), click Create preset ![](https://storage.googleapis.com/material-icons/external-assets/v4/icons/svg/ic_create_black_24px.svg).
+2. Download the preset.zip.
+
+### Upload presets to the preset store
+You can send your `preset.zip` file to us [here](mailto:berict.bedrock@gmail.com). We will verify the preset and upload it to the preset store.
+
+### Test your preset
+You can play your own preset offline. Learn how to [open offline presets]()
