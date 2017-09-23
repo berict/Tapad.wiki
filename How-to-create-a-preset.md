@@ -28,4 +28,4 @@ You can create and discover presets on the preset store.
 You can send your `preset.zip` file to us [here](mailto:berict.bedrock@gmail.com). We will verify the preset and upload it to the preset store.
 
 ### Test your preset
-You can play your own preset offline. Learn how to [open offline presets]()
+You can play your own preset offline. Learn how to [open offline presets]().
