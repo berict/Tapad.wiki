@@ -21,7 +21,7 @@ You can create and discover presets on the preset store.
 2. On the **Artist details** section, enter social media links of the artist.
 
 ### Step 4: Export the preset
-1. At the top right (or bottom right), click Create preset ![](https://storage.googleapis.com/material-icons/external-assets/v4/icons/svg/ic_create_black_24px.svg).
+1. At the top right (or bottom right), click Create preset ![](https://storage.googleapis.com/material-icons/external-assets/v4/icons/svg/ic_create_black_16px.svg).
 2. Download the preset.zip.
 
 ### Upload presets to the preset store
