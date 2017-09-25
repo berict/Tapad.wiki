@@ -2,7 +2,7 @@ You can create and discover presets on the preset store.
 
 ### Step 1: Upload sound files
 1. Get sound files to use in the preset.
-2. On your computer, go to the [Preset creator](http://berict.com/tapad/preset-store/create).
+2. On your computer, go to the <a href="http://berict.com/tapad/preset-store/create" target="_blank">Preset creator</a>.
 3. At the top, drag & drop sound files or click on the **upload icon** to select sound files.
 
 **IMPORTANT**: To add sound files, each files should be in a special format. Learn how to [make sound files for presets]().
