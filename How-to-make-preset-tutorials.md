@@ -60,3 +60,5 @@ Gesture IDs
 
 center gesture could be omitted on string formats
 `1_11_0` should be `1_11`
+
+Check more on [the example](https://github.com/berict/Tapad/blob/master/app/src/main/java/com/bedrock/padder/model/tutorial/timing.tpt),
