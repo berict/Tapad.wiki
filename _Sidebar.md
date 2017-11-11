@@ -10,4 +10,4 @@ More about Studio Berict:
 
 [*YouTube*](https://youtube.com/channel/UCAXcxUEs9Mc2gN4eWev3mAw)
 
-[*Discord*](https://discord.gg/be5dzu)
+[*Discord*](https://discord.me/berict)
