@@ -1,2 +1,2 @@
-© 2017 Studio Berict.
+© 2018 Studio Berict.
 *All sound clip copyrights are reserved to the original artists.*
