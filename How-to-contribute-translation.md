@@ -30,8 +30,9 @@ will be changed to
 **Tip**: Normally your pull requests will be revised in 2-3 days.
 
 #### ISO Language Codes
+| Language Code | Language                                                                             |
+|:----:|----------------------------------------------------------------------------------|
 | aa | Afar                                                                             |
-|----|----------------------------------------------------------------------------------|
 | ab | Abkhazian                                                                        |
 | ae | Avestan                                                                          |
 | af | Afrikaans                                                                        |
