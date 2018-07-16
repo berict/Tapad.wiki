@@ -7,7 +7,7 @@ You can contribute your translation via GitHub.
 
 ### Step 2: Add translation
 1. Navigate to `app/src/main/res/`
-2. Copy the `values-template` folder to `values-countrycode`
+2. Copy the `values-en` folder to `values-countrycode`
 3. Find your language in the chart below and replace the `countrycode` to your 2 character language code.
 4. Edit the strings in `presets.xml` and `strings.xml` in copied folder.
 
